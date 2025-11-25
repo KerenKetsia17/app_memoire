@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "219630776580",
+    "firebase_url": "https://pulsebackend-66061-default-rtdb.firebaseio.com",
+    "project_id": "pulsebackend-66061",
+    "storage_bucket": "pulsebackend-66061.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219630776580:android:d7732b1c187d7736f0a051",
+        "android_client_info": {
+          "package_name": "com.ketsia.dk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPft_s3irY9-pwu22V6kPaOqTsd0C7pI8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
